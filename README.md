@@ -13,7 +13,7 @@ Feel free to use it for your CVPR supplementary material to meet the required ci
 ```
 {
     \small
-    \bibliographystyle{ieee_fullname_supp}
+    \bibliographystyle{ieeenat_fullname_supp}
     \bibliography{refs}
 }
 ```
